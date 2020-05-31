@@ -7,6 +7,6 @@
 * [Custom data](https://github.com/PixelaGt/flusmic/wiki/Custom-data)
 
 # Flusmic UI
-* [Flusmic UI](https://github.com/PixelaGt/flusmic/wiki)
-* [Getting Started](https://github.com/PixelaGt/flusmic/wiki)
-* [Available widgets](https://github.com/PixelaGt/flusmic/wiki)
+* [Flusmic UI](https://github.com/PixelaGt/flusmic/wiki/About-Flusmic-ui)
+* [Getting Started](https://github.com/PixelaGt/flusmic/wiki/Getting-Started-Flusmic-ui)
+* [Available widgets](https://github.com/PixelaGt/flusmic/wiki/Available-widgets)
