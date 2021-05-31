@@ -1,14 +1,14 @@
 # Flusmic
 A (unofficial) prismic.io integration for Dart and Flutter.
 
-In this wiki you will find useful info of how to integrate Flusmic into your app.
+In this wiki, you will find useful info on how to integrate Flusmic into your app.
 
 There are two packages:
 
 ### Flusmic
 Prismic.io integration for Dart.
 
-[![pub](https://img.shields.io/badge/pub-2.0.0-blue)](https://pub.dev/packages/flusmic)
+[![pub](https://img.shields.io/badge/pub-3.0.0-blue)](https://pub.dev/packages/flusmic)
 
 #### Topics
 
@@ -21,7 +21,7 @@ Prismic.io integration for Dart.
 ### Flusmic UI
 Collection of widgets to improve Flusmic integration into Flutter apps.
 
-[![pub](https://img.shields.io/badge/pub-1.0.0-blue)](https://pub.dev/packages/flusmic_ui)
+[![pub](https://img.shields.io/badge/pub-3.0.0-blue)](https://pub.dev/packages/flusmic_ui)
 
 #### Topics
 
