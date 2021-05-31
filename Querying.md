@@ -6,17 +6,17 @@ This is how a simple query looks like:
 
 ```dart
 final response = await flusmic
-    .query([Predicate.at(DefaultPredicatePath.type(), 'value')]);
+    .query([Predicate.at(DefaultPredicatePath.type, 'value')]);
 ```
 
 ### Predicates
 
-You can add as many predicates you need in a single `query` call.
+You can add as many predicates as you need in a single `query` call.
 
 ```dart
 final response = await flusmic
-    .query([Predicate.at(DefaultPredicatePath.type(), 'value'),
-        Predicate.at(DefaultPredicatePath.id(), 'value')]);
+    .query([Predicate.at(DefaultPredicatePath.type, 'value'),
+        Predicate.at(DefaultPredicatePath.id, 'value')]);
 ```
 
 #### Available predicates
