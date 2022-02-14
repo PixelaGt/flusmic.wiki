@@ -1,6 +1,6 @@
 # Querying
 
-Flusmic use the `Predicate` query browser to make all the requests.
+Flusmic uses the `Predicate` query browser to make all the requests.
 
 This is how a simple query looks like:
 
@@ -75,3 +75,20 @@ final response = await flusmic
 If you will use a CustomPredicatePath with fetch o fetchLink query search, 'fetch' param must be true.
 
 More info about how Predicates works in [prismic.io query predicates API reference.](https://prismic.io/docs/rest-api/query-the-api/predicates-reference)
+
+# Graph Querying
+
+Prismic.io has a way to work with GraphQL-like syntax called GraphQuery. We can make a request using the `graphQuery()` method. You can spect a `FlusmicResponse` after that:
+
+```dart
+final query = '''
+  {
+    test {
+      title
+    }
+  }
+  ''';
+final graphResponse = await flusmic.graphQuery(query);
+```
+
+If you want to know more about it, check [Prismic reference for GraphQuery](https://prismic.io/docs/technologies/graphquery-rest-api)
